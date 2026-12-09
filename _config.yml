@@ -1,0 +1,11 @@
+# GitHub Pages builds this repository with Jekyll from / on main.
+# These paths stay in the repository and are left off pgjsolutions.com.
+exclude:
+  - README.md
+  - _private
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .sass-cache
+  - .jekyll-cache
