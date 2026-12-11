@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PG&amp;J Solutions | Janitorial Services in Fairfield, CA</title>
 <meta name="description" content="PG&amp;J Solutions: janitorial, floor care, and grounds maintenance for public buildings and commercial properties in Fairfield, CA. Launching January 2027.">
+<meta name="theme-color" content="#1b2128">
 <link rel="canonical" href="https://pgjsolutions.com/">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -29,6 +30,7 @@
   "@type": "LocalBusiness",
   "name": "PG&J Solutions",
   "url": "https://pgjsolutions.com",
+  "description": "Janitorial, floor care, and grounds maintenance for public buildings and commercial properties in Fairfield and Solano County, California. Launching January 2027.",
   "email": "info@pgjsolutions.com",
   "telephone": "+17074366296",
   "address": {
@@ -45,137 +47,306 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --deep:#1b2128; --blue:#1d5fa7; --accent:#5ca4ea; --on-accent:#10161c;
+  --accent-text:#1d5fa7; --focus:#1d5fa7; --edge:#1b2128;
+  --paper:#f7f9fb; --card:#ffffff; --line:#d5dde5; --text:#1a2128; --muted:#46535f;
+  --hero-text:#f4f7fa; --hero-muted:#b9c6d1; --link:#1d5fa7;
+  --field-bg:#ffffff; --field-border:#5f6f7c; --sbtn:#1d5fa7; --sbtn-text:#ffffff;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --deep:#12171c; --paper:#151b21; --card:#1c242c; --line:#2f3a45;
+    --text:#e8eef3; --muted:#a9b8c5; --link:#7db8f0; --accent-text:#7db8f0; --focus:#5ca4ea; --edge:#5ca4ea;
+    --field-bg:#151b21; --field-border:#8798a6; --sbtn:#5ca4ea; --sbtn-text:#10161c;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font:400 1.0625rem/1.65 "Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-weight:700;line-height:1.12;margin:0}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+header :focus-visible,.hero :focus-visible,.contact :focus-visible{outline-color:var(--accent)}
+.skip{position:absolute;left:12px;top:-100px;z-index:50;background:var(--accent);color:var(--on-accent);font-weight:700;padding:12px 18px;border-radius:6px;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4em;min-height:52px;padding:0 26px;border-radius:6px;background:var(--accent);color:var(--on-accent);font:700 1.05rem "Public Sans",system-ui,sans-serif;text-decoration:none;border:2px solid var(--accent);cursor:pointer}
+.btn:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+
+header{background:var(--deep);color:var(--hero-text);position:sticky;top:0;z-index:20;padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
+.logo{display:flex;align-items:center;min-height:48px;color:inherit;text-decoration:none}
+.logo img{display:block;height:42px;width:auto}
+header .btn{min-height:44px;padding:0 18px;font-size:1rem}
+.nav{display:flex;gap:4px;margin-left:auto;margin-right:16px}
+.nav a{color:inherit;text-decoration:none;font-weight:600;font-size:.97rem;padding:12px 10px;border-radius:6px}
+.nav a:hover{color:var(--accent)}
+.actions{display:flex;align-items:center;gap:10px}
+.burger{display:none;width:44px;height:44px;padding:0;border:2px solid currentColor;border-radius:6px;background:transparent;color:inherit;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:currentColor;transition:transform .2s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:820px){
+  .burger{display:flex}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;flex-direction:column;gap:0;background:var(--deep);border-bottom:4px solid var(--accent);padding:6px 20px 10px}
+  .nav.open{display:flex}
+  .nav a{padding:15px 4px;font-size:1.1rem;border-radius:0;border-bottom:1px solid rgba(255,255,255,.14)}
+  .nav a:last-child{border-bottom:0}
+}
+@media (max-width:520px){header .num{display:none}header .btn{padding:0 16px}}
+
+.hero{background:var(--deep);color:var(--hero-text);padding:60px 0 76px;border-bottom:8px solid var(--accent)}
+.hero-grid{display:grid;gap:40px;align-items:center}
+.kicker{font:700 .85rem "Public Sans",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+.hero h1{font-size:clamp(2.2rem,7.5vw,3.6rem);max-width:17ch}
+.hero p.sub{font-size:1.2rem;max-width:46ch;color:var(--hero-muted);margin:22px 0 30px}
+.hero .row{display:flex;flex-wrap:wrap;gap:14px}
+.hero .note{margin:20px 0 0;font-size:.95rem;color:var(--hero-muted)}
+.facts{display:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);border-top:5px solid var(--accent);border-radius:6px;padding:28px 28px 30px}
+.facts h2{font-size:1.5rem;color:var(--hero-text);margin:0 0 6px}
+.facts .src{margin:0 0 18px;font-size:.92rem;color:var(--hero-muted)}
+.facts dl{margin:0}
+.facts dt{font:700 .78rem "Public Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:16px 0 2px}
+.facts dd{margin:0;color:var(--hero-text);font-size:1.05rem;line-height:1.45}
+.facts dd a{display:inline-flex;align-items:center;min-height:44px;color:var(--hero-text);font-weight:700}
+.facts .btn{margin-top:24px;width:100%}
+@media (min-width:1021px){
+  .hero{padding:72px 0 88px}
+  .hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px}
+  .facts{display:block}
+}
+
+section{padding:64px 0}
+h2{font-size:clamp(1.8rem,5.5vw,2.6rem);margin-bottom:14px}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:641px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1021px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:4px;padding:22px}
+.card.primary{border-top-color:var(--edge)}
+.card h3{font-size:1.3rem;margin:10px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:1rem}
+.tag{display:inline-block;font:700 .78rem "Public Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:var(--blue);color:#fff}
+.tag.main{background:var(--deep);color:#fff;border:1px solid var(--accent)}
+.tag.plan{background:transparent;color:var(--muted);border:1px solid var(--muted)}
+
+.alt{background:var(--card);border-block:1px solid var(--line)}
+ol.steps{list-style:none;margin:0;padding:0;max-width:720px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+ol.steps li::before{content:counter(s);font:700 2rem "Source Serif 4",Georgia,serif;color:var(--accent-text);line-height:1}
+ol.steps b{display:block;font:700 1.25rem "Source Serif 4",Georgia,serif;margin-bottom:4px}
+ol.steps span{color:var(--muted)}
+
+.two{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
+.two p{margin:0 0 14px;max-width:60ch}
+.values{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.values li{border-left:5px solid var(--accent);padding:4px 0 4px 16px;color:var(--muted)}
+.values b{color:var(--text)}
+
+.reg .btn{background:var(--sbtn);border-color:var(--sbtn);color:var(--sbtn-text)}
+.reg p{margin:0 0 14px;max-width:70ch}
+.reg small{display:block;color:var(--muted);font-size:.92rem;line-height:1.6;margin-top:18px;max-width:84ch}
+.reg small+small{margin-top:10px}
+
+.contact{background:var(--deep);color:var(--hero-text)}
+.contact-grid{display:grid;gap:40px}
+@media (min-width:921px){.contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+.contact .lead{color:var(--hero-muted)}
+.contact ul{margin:0 0 24px;padding-left:1.2rem;color:var(--hero-muted);max-width:56ch}
+.contact .big{display:inline-flex;align-items:center;min-height:56px;font:700 clamp(1.8rem,7vw,2.6rem) "Source Serif 4",Georgia,serif;color:var(--accent);text-decoration:none}
+.contact .alt-email{margin:6px 0 0}
+.contact .alt-email a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:700}
+form.scope{background:var(--card);color:var(--text);border-radius:8px;padding:26px;border-top:5px solid var(--accent)}
+form.scope h3{font-size:1.4rem;margin:0 0 4px}
+form.scope .hint{margin:0 0 18px;color:var(--muted);font-size:.95rem}
+.field{margin:0 0 16px}
+.field label{display:block;font-weight:700;margin:0 0 6px;font-size:1rem}
+.field .opt{font-weight:400;color:var(--muted)}
+.field input,.field textarea{display:block;width:100%;min-height:48px;padding:10px 12px;font:400 1rem/1.4 "Public Sans",system-ui,sans-serif;color:var(--text);background:var(--field-bg);border:2px solid var(--field-border);border-radius:6px}
+.field textarea{min-height:130px;resize:vertical}
+.field input:focus-visible,.field textarea:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+form.scope .btn{width:100%}
+form.scope :focus-visible{outline-color:var(--focus)}
+.status{margin:14px 0 0;font-size:.95rem;color:var(--muted);min-height:1.4em}
+footer{background:var(--deep);color:var(--hero-muted);border-top:1px solid rgba(255,255,255,.14);padding:26px 0 36px;font-size:.9rem}
+footer p{margin:0 0 6px;max-width:80ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.burger span{transition:none}}
+</style>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to main content</a>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#top">PG&J <span>Solutions</span></a>
-    <div class="header-actions">
-      <nav aria-label="Main navigation">
-        <ul class="nav">
-          <li><a href="#services">Services</a></li>
-          <li><a href="#how">How we work</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <a class="header-call" href="tel:+17074366296">Call 707-436-6296</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="PG&amp;J Solutions, back to top"><img src="data:image/png;base64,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" width="284" height="84" alt="PG&amp;J Solutions"></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How we work</a>
+      <a href="#about">About</a>
+      <a href="#capability">Capability</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="btn" href="tel:+17074366296">Call<span class="num">707-436-6296</span></a>
+      <button class="burger" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
-<main id="main">
-  <section class="hero" id="top">
-    <div class="wrap">
-      <p class="eyebrow">Fairfield, California</p>
-      <h1>One point of accountability for your facility services</h1>
-      <p class="tagline">Solano County and Northern California.</p>
-      <p class="lead">We plan the work, manage it from start to finish, and inspect the job ourselves. You deal with one company for janitorial, floor care, and grounds upkeep at public buildings and commercial properties.</p>
-      <div class="hero-actions">
-        <a class="btn btn-gold" href="#contact">Request a conversation</a>
-        <a class="btn btn-outline" href="#services">View services</a>
-      </div>
-    </div>
-  </section>
 
-  <section class="section alt" id="services">
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Fairfield, California</p>
+        <h1>One point of accountability for your facility services</h1>
+        <p class="sub">We plan the work, manage it from start to finish, and inspect the job ourselves. You deal with one company for janitorial, floor care, and grounds upkeep at public buildings and commercial properties in Fairfield and Solano County.</p>
+        <div class="row">
+          <a class="btn" href="#contact">Request a conversation</a>
+          <a class="btn ghost" href="#services">View services</a>
+        </div>
+        <p class="note">Serving Solano County and Northern California. Launching January 2027.</p>
+      </div>
+      <aside class="facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">Capability snapshot</h2>
+        <p class="src">The basics, at a glance.</p>
+        <dl>
+          <dt>Primary focus</dt><dd>Janitorial Services (NAICS 561720)</dd>
+          <dt>Service area</dt><dd>Fairfield &amp; Solano County, CA</dd>
+          <dt>Direct line</dt><dd><a href="tel:+17074366296">707-436-6296</a></dd>
+          <dt>Status</dt><dd>Launching January 2027. SAM.gov registration, UEI and CAGE pending.</dd>
+        </dl>
+        <a class="btn" href="docs/capability-statement-pgj-v2.pdf" rel="noopener">Capability statement (PDF)</a>
+      </aside>
+    </div>
+  </div>
+
+  <section id="services">
     <div class="wrap">
       <h2>Services</h2>
+      <p class="lead">Recurring and one-time work for offices, public buildings, and commercial properties. Janitorial is our primary launch focus.</p>
       <div class="grid">
-        <article class="card featured">
-          <span class="tag tag-live">Launch service</span>
-          <h3>Janitorial &amp; Custodial</h3>
-          <p>Recurring cleaning for offices, public buildings, restrooms, break rooms, and common areas, scheduled to fit operating hours, including evenings and weekends. Tasks include restroom cleaning and restocking, trash removal, floor care, and high-touch disinfecting.</p>
-        </article>
-        <article class="card featured">
-          <span class="tag tag-live">Launch service</span>
-          <h3>Commercial Carpet &amp; Floor Care</h3>
-          <p>Carpet cleaning and hard-floor care for offices and public buildings, including vacuuming, spot treatment, carpet extraction, and floor scrubbing and refinishing. Can be scheduled on its own or as part of a recurring janitorial contract.</p>
-        </article>
-        <article class="card featured">
-          <span class="tag tag-live">Launch service</span>
-          <h3>Grounds Maintenance</h3>
-          <p>Routine exterior upkeep: mowing, edging, and litter and debris removal, so the outside of your facility looks as cared for as the inside. Routine maintenance only; we do not do landscape installation.</p>
-        </article>
-        <article class="card">
-          <span class="tag">Planned</span>
-          <h3>Equipment Repair &amp; Maintenance</h3>
-          <p>Repair and maintenance of commercial and industrial equipment, coordinated through licensed specialty partners. PG&amp;J manages the scheduling and follow-up, so you still have one point of contact.</p>
-        </article>
+        <div class="card primary"><span class="tag main">Primary launch focus</span><h3>Janitorial &amp; Custodial</h3><p>Recurring cleaning for offices, public buildings, restrooms, break rooms, and common areas, scheduled to fit operating hours, including evenings and weekends. Tasks include restroom cleaning and restocking, trash removal, floor care, and high-touch disinfecting.</p></div>
+        <div class="card"><span class="tag">Launch service</span><h3>Commercial Carpet &amp; Floor Care</h3><p>Carpet cleaning and hard-floor care for offices and public buildings, including vacuuming, spot treatment, carpet extraction, and floor scrubbing and refinishing. Can be scheduled on its own or as part of a recurring janitorial contract.</p></div>
+        <div class="card"><span class="tag">Launch service</span><h3>Grounds Maintenance</h3><p>Routine exterior upkeep: mowing, edging, and litter and debris removal, so the outside of your facility looks as cared for as the inside. Routine maintenance only; we do not do landscape installation.</p></div>
+        <div class="card"><span class="tag plan">Planned</span><h3>Equipment Repair &amp; Maintenance</h3><p>Repair and maintenance of commercial and industrial equipment, coordinated through licensed specialty partners. PG&amp;J manages the scheduling and follow-up, so you still have one point of contact.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="how">
+  <section id="how" class="alt">
     <div class="wrap">
       <h2>How we work</h2>
-      <p>A facility manager shouldn&rsquo;t have to coordinate a different vendor for every task. We take responsibility for the full scope, with our own management and on-site quality control.</p>
+      <p class="lead">A facility manager shouldn&rsquo;t have to coordinate a different vendor for every task. We take responsibility for the full scope, with our own management and on-site quality control.</p>
       <ol class="steps">
-        <li>
-          <span class="step-num" aria-hidden="true">1</span>
-          <h3>Scope</h3>
-          <p>We review the statement of work, walk the site where possible, and confirm tasks, frequencies, hours, and access rules in writing.</p>
-        </li>
-        <li>
-          <span class="step-num" aria-hidden="true">2</span>
-          <h3>Staff and schedule</h3>
-          <p>PG&amp;J manages, schedules, and inspects the work. Core cleaning is performed by PG&amp;J or by vetted subcontractors under PG&amp;J&rsquo;s on-site supervision, and PG&amp;J is accountable for the result. We set the schedule, supplies, and site contacts. Specialty work, such as equipment repair, goes to licensed partners, and PG&amp;J stays responsible for it.</p>
-        </li>
-        <li>
-          <span class="step-num" aria-hidden="true">3</span>
-          <h3>Quality control</h3>
-          <p>We inspect the work against the written scope, track issues until they are closed, and report back, so you have one contact for every question.</p>
-        </li>
+        <li><div><b>Scope</b><span>We review the statement of work, walk the site where possible, and confirm tasks, frequencies, hours, and access rules in writing.</span></div></li>
+        <li><div><b>Staff and schedule</b><span>PG&amp;J manages, schedules, and inspects the work. Core cleaning is performed by PG&amp;J or by vetted subcontractors under PG&amp;J&rsquo;s on-site supervision, and PG&amp;J is accountable for the result. Specialty work, such as equipment repair, goes to licensed partners, and PG&amp;J stays responsible for it.</span></div></li>
+        <li><div><b>Quality control</b><span>We inspect the work against the written scope, track issues until they are closed, and report back, so you have one contact for every question.</span></div></li>
       </ol>
     </div>
   </section>
 
-  <section class="section alt" id="accountable">
-    <div class="wrap narrow">
+  <section id="accountable">
+    <div class="wrap">
       <h2>How we will be accountable</h2>
-      <p>PG&amp;J is a new company and does not yet have contract past performance. We confirm the scope in writing, walk the site where possible, and inspect the work against that scope. Issues are tracked until they are closed. References will be added as contracts are completed.</p>
+      <p class="lead" style="margin:0">PG&amp;J is a new company and does not yet have contract past performance. We confirm the scope in writing, walk the site where possible, and inspect the work against that scope. Issues are tracked until they are closed. References will be added as contracts are completed.</p>
     </div>
   </section>
 
-  <section class="section" id="about">
-    <div class="wrap narrow">
-      <h2>About PG&J Solutions</h2>
-      <p>Simeon Meehan started PG&amp;J Solutions because too many jobs get passed between vendors who don&rsquo;t coordinate with each other. The company is set up so a facility manager has one person to call, who follows through and takes responsibility for the outcome.</p>
-      <p>At PG&amp;J, Simeon will be on site doing quality control in person: walking the facility, checking the work against the written scope, and fixing problems before they reach you.</p>
-      <p><strong>Accountability.</strong> We own the result, whoever performs the task. <strong>Respect.</strong> Courteous, professional conduct with every customer. <strong>Reliability.</strong> Work done on the agreed schedule, to the written scope. <strong>Transparency.</strong> Clear communication and no surprises.</p>
-      <p>Service area: Solano County, Northern California, and nearby regions, including Travis AFB. We are also pursuing janitorial and grounds work with Solano County, the cities of Fairfield, Vacaville, and Suisun City, Travis AFB, and local school districts, including through Cal eProcure. We are a new company.</p>
-    </div>
-  </section>
-
-  <section class="section alt" id="credentials">
-    <div class="wrap narrow">
-      <div class="reg-box" role="note" aria-label="Capability statement and government registration status">
-        <h2>Capability statement and registration</h2>
-        <p><a class="btn btn-gold" href="docs/capability-statement-pgj-v2.pdf">Download our capability statement (PDF)</a></p>
-        <p>A capability statement is a short overview of what we do, written for government buyers.</p>
-        <p>The LLC is planned for January 2027. SAM.gov registration will follow LLC formation. The UEI and CAGE code will be listed here once issued.</p>
-        <p>NAICS 561720 Janitorial Services (primary) &middot; 561730 Landscaping Services &middot; 811310 Commercial and Industrial Machinery and Equipment Repair and Maintenance (planned) &middot; 561710 Pest Control (planned, not a launch service) &middot; 562111 Solid Waste Collection (planned, not a launch service) &middot; 236220 Commercial and Institutional Building Construction (planned, not a launch service).</p>
-        <p>PSC S201 Custodial Janitorial Services &middot; S208 Landscaping/Groundskeeping Services.</p>
+  <section id="about" class="alt">
+    <div class="wrap">
+      <h2>About PG&amp;J Solutions</h2>
+      <div class="two">
+        <div>
+          <p>Simeon Meehan started PG&amp;J Solutions because too many jobs get passed between vendors who don&rsquo;t coordinate with each other. The company is set up so a facility manager has one person to call, who follows through and takes responsibility for the outcome.</p>
+          <p>At PG&amp;J, Simeon will be on site doing quality control in person: walking the facility, checking the work against the written scope, and fixing problems before they reach you.</p>
+          <p>Service area: Solano County, Northern California, and nearby regions, including Travis AFB. We are also pursuing janitorial and grounds work with Solano County, the cities of Fairfield, Vacaville, and Suisun City, Travis AFB, and local school districts, including through Cal eProcure. We are a new company.</p>
+        </div>
+        <ul class="values">
+          <li><b>Accountability.</b> We own the result, whoever performs the task.</li>
+          <li><b>Respect.</b> Courteous, professional conduct with every customer.</li>
+          <li><b>Reliability.</b> Work done on the agreed schedule, to the written scope.</li>
+          <li><b>Transparency.</b> Clear communication and no surprises.</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="cta" id="contact">
+  <section id="capability" class="reg">
     <div class="wrap">
-      <h2>Have a facility that needs dependable service?</h2>
-      <p>Send us your scope of work or site details and we will respond with questions and next steps. Please include the facility name and location, services needed and how often, approximate square footage, desired start date and access requirements, and any solicitation number.</p>
-      <p><a class="btn btn-gold" href="mailto:info@pgjsolutions.com">info@pgjsolutions.com</a></p>
-      <p><a class="phone" href="tel:+17074366296">707-436-6296</a> &middot; Fairfield, California &middot; pgjsolutions.com</p>
+      <h2>Capability statement and registration</h2>
+      <p><a class="btn" href="docs/capability-statement-pgj-v2.pdf" rel="noopener">Download our capability statement (PDF)</a></p>
+      <p>A capability statement is a short overview of what we do, written for government buyers.</p>
+      <p>The LLC is planned for January 2027. SAM.gov registration will follow LLC formation. The UEI and CAGE code will be listed here once issued.</p>
+      <small>NAICS 561720 Janitorial Services (primary) · 561730 Landscaping Services · 811310 Commercial and Industrial Machinery and Equipment Repair and Maintenance (planned) · 561710 Pest Control (planned, not a launch service) · 562111 Solid Waste Collection (planned, not a launch service) · 236220 Commercial and Institutional Building Construction (planned, not a launch service).</small>
+      <small>PSC S201 Custodial Janitorial Services · S208 Landscaping/Groundskeeping Services.</small>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Have a facility that needs dependable service?</h2>
+        <p class="lead">Send us your scope of work or site details and we will respond with questions and next steps. It helps to include:</p>
+        <ul>
+          <li>Facility name and location</li>
+          <li>Services needed and how often</li>
+          <li>Approximate square footage</li>
+          <li>Desired start date and access requirements</li>
+          <li>Any solicitation number</li>
+        </ul>
+        <a class="big" href="tel:+17074366296">707-436-6296</a>
+        <p class="alt-email">Or email <a href="mailto:info@pgjsolutions.com?subject=Scope%20of%20work">info@pgjsolutions.com</a></p>
+      </div>
+      <form class="scope" id="scope-form" action="[FORM_ENDPOINT]" method="post">
+        <h3>Send your scope of work</h3>
+        <p class="hint">Fields marked * are required.</p>
+        <div class="field"><label for="f-name">Your name *</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-org">Organization or agency <span class="opt">(optional)</span></label><input id="f-org" name="organization" type="text" autocomplete="organization"></div>
+        <div class="field"><label for="f-contact">Phone or email *</label><input id="f-contact" name="contact" type="text" autocomplete="email" required></div>
+        <div class="field"><label for="f-scope">Scope of work and facility location *</label><textarea id="f-scope" name="scope" required></textarea></div>
+        <button class="btn" type="submit">Send scope of work</button>
+        <p class="status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 </main>
-<footer class="site-footer">
+
+<footer>
   <div class="wrap">
-    <p class="footer-brand">PG&J Solutions</p>
-    <p>&copy; 2026 PG&J Solutions &middot; Fairfield, California &middot; pgjsolutions.com</p>
-    <p class="disclaimer">PG&J Solutions is a private company. It is not affiliated with, endorsed by, or acting on behalf of any government agency.</p>
+    <p>© 2026 PG&amp;J Solutions · Fairfield, California · pgjsolutions.com</p>
+    <p>PG&amp;J Solutions is a private company. It is not affiliated with, endorsed by, or acting on behalf of any government agency.</p>
   </div>
 </footer>
+<script>
+(function(){
+  var b=document.getElementById('menu-btn'),n=document.getElementById('site-nav');
+  if(b&&n){
+    var set=function(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Open menu');};
+    b.addEventListener('click',function(){set(!n.classList.contains('open'));});
+    n.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+    window.addEventListener('resize',function(){if(window.innerWidth>820)set(false);});
+  }
+  var f=document.getElementById('scope-form'),s=document.getElementById('form-status');
+  if(f){
+    f.addEventListener('submit',function(e){
+      // While the form endpoint is still a placeholder, open a pre-filled email instead.
+      if((f.getAttribute('action')||'').indexOf('[FORM_ENDPOINT]')===-1)return;
+      e.preventDefault();
+      var v=function(id){return document.getElementById(id).value.trim();};
+      var body='Name: '+v('f-name')+'\r\nOrganization: '+(v('f-org')||'n/a')+'\r\nPhone or email: '+v('f-contact')+'\r\n\r\nScope of work / facility location:\r\n'+v('f-scope');
+      window.location.href='mailto:info@pgjsolutions.com?subject='+encodeURIComponent('Scope of work request')+'&body='+encodeURIComponent(body);
+      s.textContent='Your email app should open with your details filled in. If it does not, email info@pgjsolutions.com.';
+    });
+  }
+})();
+</script>
 </body>
 </html>
